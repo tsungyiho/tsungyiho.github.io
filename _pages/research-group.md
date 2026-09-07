@@ -134,13 +134,13 @@ order: 4
             <span class="post">PhD student</span>
             <span class="period">2024 - </span>
             <span class="link">
-                <a href="https://githubshuoren.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a>
+                <a href="https://shuoren-mike.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a>
                 <a href="mailto:sren@cse.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
             </span>
         </div>
     </div>
     <div class="people card p-2">
-        <div class="photo"><img src="/assets/img/group/shen_libo.jpg" alt="Libo SHEN - Photo"></div>
+        <div class="photo"><img src="/assets/img/group/libo_shen.jpg" alt="Libo SHEN - Photo"></div>
         <div class="info">
             <h4 class="name">Libo SHEN</h4>
             <span class="post">PhD student</span>
