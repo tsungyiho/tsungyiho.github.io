@@ -34,7 +34,6 @@ order: 4
         <div class="photo"><img src="/assets/img/group/zhen_zhuang.jpg" alt="Zhen ZHUANG - Photo"></div>
         <div class="info">
             <h4 class="name">Zhen ZHUANG</h4>
-            <span class="post">PhD 2021-2025</span>
             <span class="period">Post Doc 2025 - </span>
             <span class="link">
                 <a href="https://zzhuang95.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a>
@@ -58,7 +57,6 @@ order: 4
         <div class="photo"><img src="/assets/img/group/rongliang_fu.jpg" alt="Rongliang FU - Photo"></div>
         <div class="info">
             <h4 class="name">Rongliang FU</h4>
-            <span class="post">PhD 2022-2026</span>
             <span class="period">Post Doc 2026 - </span>
             <span class="link">
                 <a href="https://flians.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a>
@@ -70,11 +68,31 @@ order: 4
         <div class="photo"><img src="/assets/img/group/siyuan_liang.jpg" alt="Siyuan LIANG - Photo"></div>
         <div class="info">
             <h4 class="name">Siyuan LIANG</h4>
-            <span class="post">PhD 2022-2026</span>
             <span class="period">Post Doc 2026 - </span>
             <span class="link">
                 <a href="https://syliang1999.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a>
                 <a href="mailto:siyuan.liang@link.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
+            </span>
+        </div>
+    </div>
+    <div class="people card p-2">
+        <div class="photo"><img src="/assets/img/group/kai_li.jpg" alt="Kai LI - Photo"></div>
+        <div class="info">
+            <h4 class="name">Kai LI</h4>
+            <span class="period">Post Doc 2026 - </span>
+            <span class="link">
+                <a href="mailto:lik32021@mail.sustech.edu.cn" title="Email"><i class="fa-solid fa-envelope"></i></a>
+            </span>
+        </div>
+    </div>
+    <div class="people card p-2">
+        <div class="photo"><img src="/assets/img/group/xiangyu_ren.jpg" alt="Xiangyu REN - Photo"></div>
+        <div class="info">
+            <h4 class="name">Xiangyu REN</h4>
+            <span class="period">Post Doc 2026 - </span>
+            <span class="link">
+                <a href="https://xiyurain.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a>
+                <a href="mailto:xiangyu.ren@ed.ac.uk" title="Email"><i class="fa-solid fa-envelope"></i></a>
             </span>
         </div>
     </div>
@@ -294,16 +312,22 @@ order: 4
 
 
 ### Alumni
+Zhen ZHUANG (PhD 2021-2025) <a href="https://zzhuang95.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:zhuangzhen1995@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+
+Rongliang FU (PhD 2022-2026) <a href="https://flians.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:rlfu@cse.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
+
+Siyuan LIANG (PhD 2022-2026) <a href="https://syliang1999.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:siyuan.liang@link.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
+
 Shui JIANG (PhD 2022-2026) <a href="https://www.linkedin.com/in/shui-jiang-652a3220b/" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a> <a href="mailto:sjiang22@cse.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
 
 Zaitang LI (PhD 2022-2026) <a href="https://lizaitang.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:ztli@cse.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
 
 Chen JIANG (Mphil 2024-2026) <a href="https://jesselasse.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:1155229121@link.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
 
-Yung-Chen TANG (Research Assistant 2025) <a href="https://sites.google.com/view/yungchentang" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:yctang@cse.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
+Lei HSIUNG (Research Assistant 2023) <a href="https://hsiung.cc/" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:leihsiung.ray@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
 
 Sheng-Yen CHOU (Research Assistant 2024) <a href="https://frankccccc.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:shengyenchou@cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
 
-Lei HSIUNG (Research Assistant 2023) <a href="https://hsiung.cc/" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:leihsiung.ray@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+Yung-Chen TANG (Research Assistant 2025) <a href="https://sites.google.com/view/yungchentang" title="Homepage"><i class="fa-solid fa-house"></i></a> <a href="mailto:yctang@cse.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
 
 Zhuo-Ying JIANG (Research Assistant 2025) <a href="mailto:jzyalice@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
