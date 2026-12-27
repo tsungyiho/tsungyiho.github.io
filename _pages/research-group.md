@@ -101,18 +101,6 @@ order: 4
 ### PhD Student 
 <div class="research-group clearfix">
     <div class="people card p-2">
-        <div class="photo"><img src="/assets/img/group/xiaomeng_hu.png" alt="Xiaomeng HU - Photo"></div>
-        <div class="info">
-            <h4 class="name">Xiaomeng HU</h4>
-            <span class="post">PhD student</span>
-            <span class="period">2023 - </span>
-            <span class="link">
-                <a href="https://gregxmhu.github.io/" title="Homepage"><i class="fa-solid fa-house"></i></a>
-                <a href="mailto:xmhu23@cse.cuhk.edu.hk" title="Email"><i class="fa-solid fa-envelope"></i></a>
-            </span>
-        </div>
-    </div>
-    <div class="people card p-2">
         <div class="photo"><img src="/assets/img/group/shanyi_li.jpg" alt="Shanyi LI - Photo"></div>
         <div class="info">
             <h4 class="name">Shanyi LI</h4>
